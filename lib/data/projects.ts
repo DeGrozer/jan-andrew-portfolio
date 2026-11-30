@@ -107,7 +107,7 @@ export const selectedWorkProjects: PortfolioProject[] = [
       { src: "/images/projects/geobase/gebase.png", alt: "Philippine GeoBase map interface" },
     ],
     imageAlt: "Preview placeholder for Philippine GeoBase",
-    liveUrl: "https://map-maqvxxbyp-degrozers-projects.vercel.app/",
+    liveUrl: "https://map-chi-rose.vercel.app/",
     status: "wip",
   },
 ];
